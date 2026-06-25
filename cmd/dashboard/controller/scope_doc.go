@@ -35,6 +35,8 @@
 //	fs.delete             nezha:server:delete
 //	fs.download_url       nezha:server:read
 //	fs.upload_url         nezha:server:write
+//	cron.list             nezha:cron:read
+//	cron.dispatch         nezha:cron:exec
 //
 // # REST endpoints (PAT required scope)
 //
